@@ -60,4 +60,11 @@ python automation/nicelinks.site.py
 
 通过 `helium` 库，无头访问[倾城之链](https://nicelinks.site/explore/all)，获取网站上某一部分内容（箴言锦语），并输出。
 
+### 词云图
+
+将文本内容置于 target.txt，可一键为其生成词云图；并且可以指定词云图形状（根据 style.jpg） ，具体命令如下：
+
+```python
+python3 wordcloud/gen-wordcloud-img.py
+```
 
